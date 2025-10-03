@@ -1,0 +1,4 @@
+.bhfh-delete-item { width: 23px; margin-left: 10px; border: none; background: #ddd; cursor: pointer; }
+.bhfh-history-results { background: #dcdcdc36; border-radius: 10px; padding-top: 12px; font-size: 15px; }
+.bhfh-history-border { border: solid #135e96 2px !important; }
+button.bhfh-view-history { margin-top: 7px; margin-bottom: 8px; border-color: #80808000; cursor: pointer; }
